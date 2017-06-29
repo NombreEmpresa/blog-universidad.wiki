@@ -1,0 +1,1 @@
+Acá se coloca la imagen de lo que se tiene pensado a hacer en el proyecto a futuro.
